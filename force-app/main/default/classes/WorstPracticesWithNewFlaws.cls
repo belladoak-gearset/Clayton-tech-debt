@@ -27,7 +27,7 @@ public with sharing class WorstPracticesWithNewFlaws {
      */
     public void setInsecureCookie() {
         // This sets a cookie that is neither secure nor httpOnly
-        Cookie c = new Cookie('SessionId', 'abcdef123456', null, -1, false);
+        Cookie c = new Cookie('SessionId', 'abcdef123456', null, -1, true);
         ApexPages.currentPage().setCookies(new Cookie[] { c });
 
         // Logging sensitive info
